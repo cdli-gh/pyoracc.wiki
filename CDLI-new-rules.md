@@ -23,3 +23,4 @@ Example : #version: 0.1
 """version_protocol : VERSION ID newline"""
 ```
 
+More rules will be added to fix these [issues](https://docs.google.com/spreadsheets/d/1Tr98H0cJcFMD6_f6_60aMMt0p93rfnRXUQBDaiwsq_s/edit?usp=sharing).
