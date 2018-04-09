@@ -23,4 +23,10 @@ Example : #version: 0.1
 """version_protocol : VERSION ID newline"""
 ```
 
+4. The query (?) symbol after ID in text statement is now handled. 
+Example : &P001055 = ATU 5, pl. 038, W 9123,?
+
+"""text_statement : AMPERSAND ID EQUALS ID newline
+                            | AMPERSAND ID EQUALS ID QUERY newline """
+
 More rules will be added to fix these [issues](https://docs.google.com/spreadsheets/d/1Tr98H0cJcFMD6_f6_60aMMt0p93rfnRXUQBDaiwsq_s/edit?usp=sharing).
