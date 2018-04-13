@@ -36,7 +36,7 @@ Example : >>Q000023 026 ?
 """link_reference : link_reference ID
                           | link_reference COMMA ID
                           | link_reference REFERENCE
-                          | link_reference REFERENCE QUERY"""
+                          | link_reference ID QUERY"""
 ```
 
 
