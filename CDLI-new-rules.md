@@ -30,4 +30,14 @@ Example : &P001055 = ATU 5, pl. 038, W 9123,?
                             | AMPERSAND ID EQUALS ID QUERY newline """
 ```
 
+5. The query (?) symbol after link reference is now handled. 
+Example : >>Q000023 026 ?
+```
+"""link_reference : link_reference ID
+                          | link_reference COMMA ID
+                          | link_reference REFERENCE
+                          | link_reference REFERENCE QUERY"""
+```
+
+
 More rules will be added to fix these [issues](https://docs.google.com/spreadsheets/d/1Tr98H0cJcFMD6_f6_60aMMt0p93rfnRXUQBDaiwsq_s/edit?usp=sharing).
