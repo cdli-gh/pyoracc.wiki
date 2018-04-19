@@ -39,5 +39,20 @@ Example : >>Q000023 026 ?
                           | link_reference ID QUERY"""
 ```
 
+6. The '@edge' is handled now.
+'''surface_specifier  : OBVERSE
+                              | REVERSE
+                              | LEFT
+                              | RIGHT
+                              | TOP
+                              | BOTTOM
+                              | EDGE'''
+"""milestone_name : CATCHLINE
+                          | COLOPHON
+                          | DATE
+                          | SIGNATURES
+                          | SIGNATURE
+                          | SUMMARY
+                          | WITNESSES"""
 
 More rules will be added to fix these [issues](https://docs.google.com/spreadsheets/d/1Tr98H0cJcFMD6_f6_60aMMt0p93rfnRXUQBDaiwsq_s/edit?usp=sharing).
